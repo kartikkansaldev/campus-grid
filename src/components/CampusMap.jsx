@@ -186,8 +186,8 @@ export default function CampusMap() {
             onClick={() => setActiveCategory(cat.id)}
             className={`px-3 py-1.5 rounded-full text-xs font-bold cursor-pointer transition-all border-2 whitespace-nowrap flex-shrink-0 ${
               activeCategory === cat.id
-                ? 'bg-[var(--color-text-dark)] text-white border-[var(--color-text-dark)]'
-                : 'bg-[var(--color-card)] text-[var(--color-text-dark)] border-[var(--color-border-light)] hover:border-[var(--color-border)]'
+                ? 'bg-[var(--color-text)] text-white border-[var(--color-text)]'
+                : 'bg-[var(--color-card)] text-[var(--color-text)] border-[var(--color-border-light)] hover:border-[var(--color-border)]'
             }`}
           >
             {cat.icon} {cat.label}

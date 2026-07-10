@@ -2,15 +2,12 @@
 
 /* ===== Vintage Blueprint Design System ===== */
 @theme {
-  --color-bg: #4B4B4B;
+  --color-bg: #F7F3EB;
   --color-card: #F9F6EF;
   --color-card-inner: #F0ECE2;
-  --color-text: #F9F6EF;
-  --color-text-secondary: #E5DCC8;
-  --color-text-muted: #D4C9B0;
-  --color-text-dark: #0F172A;
-  --color-text-secondary-dark: #334155;
-  --color-text-muted-dark: #475569;
+  --color-text: #0F172A;
+  --color-text-secondary: #334155;
+  --color-text-muted: #475569;
   --color-accent: #A8451F;
   --color-accent-hover: #8F3A19;
   --color-border: #1E293B;
@@ -106,13 +103,6 @@ body > #root {
   border-radius: 14px;
   position: relative;
   box-shadow: 5px 5px 0 0 var(--color-border);
-}
-
-.neo-card, .neo-card-static, header, .mobile-menu-overlay, .btn-secondary, .btn-primary {
-  --color-text: var(--color-text-dark);
-  --color-text-secondary: var(--color-text-secondary-dark);
-  --color-text-muted: var(--color-text-muted-dark);
-  color: var(--color-text);
 }
 
 /* Paper texture inside cards */

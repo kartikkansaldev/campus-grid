@@ -80,8 +80,8 @@ export default function Explore() {
                       aria-pressed={isActive}
                       className={`flex items-center justify-between px-4 py-3 rounded-xl text-sm font-bold transition-all cursor-pointer border-[2.5px] hover:-translate-y-[2px] hover:-translate-x-[2px] active:translate-y-[2px] active:translate-x-[2px] active:shadow-[1px_1px_0_0_var(--color-border)] ${
                         isActive
-                          ? 'bg-[var(--color-text-dark)] text-white border-[var(--color-text-dark)] shadow-[4px_4px_0_0_var(--color-accent)]'
-                          : 'bg-[var(--color-card)] text-[var(--color-text-dark)] border-[var(--color-border)] shadow-[4px_4px_0_0_var(--color-border)] hover:shadow-[6px_6px_0_0_var(--color-border)]'
+                          ? 'bg-[var(--color-text)] text-white border-[var(--color-text)] shadow-[4px_4px_0_0_var(--color-accent)]'
+                          : 'bg-[var(--color-card)] text-[var(--color-text)] border-[var(--color-border)] shadow-[4px_4px_0_0_var(--color-border)] hover:shadow-[6px_6px_0_0_var(--color-border)]'
                       }`}
                     >
                       <div className="flex items-center gap-3">

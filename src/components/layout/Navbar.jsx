@@ -25,7 +25,7 @@ export default function Navbar() {
 
   return (
     <>
-      <header className="sticky top-0 z-40 border-b-[2.5px] border-[var(--color-border)]" style={{ backgroundColor: 'var(--color-card)' }}>
+      <header className="sticky top-0 z-40 border-b-[2.5px] border-[var(--color-border)]" style={{ backgroundColor: 'var(--color-bg)' }}>
         <div className="max-w-[1400px] mx-auto px-3 sm:px-4 md:px-6 flex items-center justify-between h-14 sm:h-16 gap-3 md:gap-6">
           {/* Logo */}
           <div className="flex-1 flex justify-start">
@@ -117,7 +117,7 @@ export default function Navbar() {
 
       {/* Mobile Menu Overlay */}
       {mobileOpen && (
-        <div className="mobile-menu-overlay fixed inset-0 z-30 pt-20 px-6 animate-in" style={{ backgroundColor: 'var(--color-card)' }}>
+        <div className="mobile-menu-overlay fixed inset-0 z-30 pt-20 px-6 animate-in" style={{ backgroundColor: 'var(--color-bg)' }}>
           <nav className="flex flex-col gap-2">
             {!isAdminView && navItems.map((item, i) => {
               const isActive = location.pathname === item.path;

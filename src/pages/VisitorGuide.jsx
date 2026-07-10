@@ -84,7 +84,7 @@ export default function VisitorGuide() {
                 key={i}
                 onClick={action.action}
                 className={`flex items-center gap-2 px-4 py-2 rounded-lg font-bold border-2 transition-all cursor-pointer hover:-translate-y-1 ${
-                  action.color || 'bg-white text-[var(--color-text-dark)] border-[var(--color-border-light)] hover:border-[var(--color-border)] hover:shadow-[4px_4px_0_0_var(--color-border)]'
+                  action.color || 'bg-white text-[var(--color-text)] border-[var(--color-border-light)] hover:border-[var(--color-border)] hover:shadow-[4px_4px_0_0_var(--color-border)]'
                 }`}
                 style={action.color ? { boxShadow: '4px 4px 0px 0px rgba(220, 38, 38, 0.2)' } : {}}
               >

@@ -42,50 +42,50 @@ export default function BlueprintBackground() {
         <defs>
           {/* Default Grid */}
           <pattern id="gridMinor" width="60" height="60" patternUnits="userSpaceOnUse">
-            <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#FFFFFF" strokeWidth="1" opacity="0.15" />
+            <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#B0A898" strokeWidth="1" opacity="0.9" />
           </pattern>
           <pattern id="gridMajor" width="300" height="300" patternUnits="userSpaceOnUse">
-            <path d="M 300 0 L 0 0 0 300" fill="none" stroke="#FFFFFF" strokeWidth="1.5" opacity="0.3" />
+            <path d="M 300 0 L 0 0 0 300" fill="none" stroke="#8C8578" strokeWidth="1.5" opacity="0.9" />
           </pattern>
 
           {/* Diagonal Left */}
           <pattern id="diagLeftMinor" width="60" height="60" patternUnits="userSpaceOnUse">
-            <path d="M 60 0 L 0 60" fill="none" stroke="#FFFFFF" strokeWidth="1" opacity="0.15" />
+            <path d="M 60 0 L 0 60" fill="none" stroke="#B0A898" strokeWidth="1" opacity="0.9" />
           </pattern>
           <pattern id="diagLeftMajor" width="300" height="300" patternUnits="userSpaceOnUse">
-            <path d="M 300 0 L 0 300" fill="none" stroke="#FFFFFF" strokeWidth="1.5" opacity="0.3" />
+            <path d="M 300 0 L 0 300" fill="none" stroke="#8C8578" strokeWidth="1.5" opacity="0.9" />
           </pattern>
 
           {/* Diagonal Right */}
           <pattern id="diagRightMinor" width="60" height="60" patternUnits="userSpaceOnUse">
-            <path d="M 0 0 L 60 60" fill="none" stroke="#FFFFFF" strokeWidth="1" opacity="0.15" />
+            <path d="M 0 0 L 60 60" fill="none" stroke="#B0A898" strokeWidth="1" opacity="0.9" />
           </pattern>
           <pattern id="diagRightMajor" width="300" height="300" patternUnits="userSpaceOnUse">
-            <path d="M 0 0 L 300 300" fill="none" stroke="#FFFFFF" strokeWidth="1.5" opacity="0.3" />
+            <path d="M 0 0 L 300 300" fill="none" stroke="#8C8578" strokeWidth="1.5" opacity="0.9" />
           </pattern>
 
           {/* Vertical Strips */}
           <pattern id="vertMinor" width="60" height="60" patternUnits="userSpaceOnUse">
-            <path d="M 0 0 L 0 60" fill="none" stroke="#FFFFFF" strokeWidth="1" opacity="0.15" />
+            <path d="M 0 0 L 0 60" fill="none" stroke="#B0A898" strokeWidth="1" opacity="0.9" />
           </pattern>
           <pattern id="vertMajor" width="300" height="300" patternUnits="userSpaceOnUse">
-            <path d="M 0 0 L 0 300" fill="none" stroke="#FFFFFF" strokeWidth="1.5" opacity="0.3" />
+            <path d="M 0 0 L 0 300" fill="none" stroke="#8C8578" strokeWidth="1.5" opacity="0.9" />
           </pattern>
 
           {/* Horizontal Strips */}
           <pattern id="horizMinor" width="60" height="60" patternUnits="userSpaceOnUse">
-            <path d="M 0 0 L 60 0" fill="none" stroke="#FFFFFF" strokeWidth="1" opacity="0.15" />
+            <path d="M 0 0 L 60 0" fill="none" stroke="#B0A898" strokeWidth="1" opacity="0.9" />
           </pattern>
           <pattern id="horizMajor" width="300" height="300" patternUnits="userSpaceOnUse">
-            <path d="M 0 0 L 300 0" fill="none" stroke="#FFFFFF" strokeWidth="1.5" opacity="0.3" />
+            <path d="M 0 0 L 300 0" fill="none" stroke="#8C8578" strokeWidth="1.5" opacity="0.9" />
           </pattern>
 
           {/* Wavy Vertical Lines */}
           <pattern id="wavyMinor" width="60" height="60" patternUnits="userSpaceOnUse">
-            <path d="M 30 0 Q 60 15, 30 30 T 30 60" fill="none" stroke="#FFFFFF" strokeWidth="1" opacity="0.15" />
+            <path d="M 30 0 Q 60 15, 30 30 T 30 60" fill="none" stroke="#B0A898" strokeWidth="1" opacity="0.9" />
           </pattern>
           <pattern id="wavyMajor" width="300" height="300" patternUnits="userSpaceOnUse">
-            <path d="M 150 0 Q 300 75, 150 150 T 150 300" fill="none" stroke="#FFFFFF" strokeWidth="1.5" opacity="0.3" />
+            <path d="M 150 0 Q 300 75, 150 150 T 150 300" fill="none" stroke="#8C8578" strokeWidth="1.5" opacity="0.9" />
           </pattern>
         </defs>
 
