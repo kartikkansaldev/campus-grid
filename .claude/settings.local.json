@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/karti/.cache/puppeteer/**)",
+      "Read(//c/Users/karti/AppData/Local/**)",
+      "Bash(npm run *)",
+      "Bash(node _verify_tmp.js)",
+      "Bash(node _probe_tmp.mjs)",
+      "Bash(node -e ' *)",
+      "Bash(node _probe2_tmp.mjs)",
+      "Bash(node _probe3_tmp.mjs)",
+      "Bash(node _migrate_tmp.mjs)",
+      "Bash(npx oxlint *)",
+      "Bash(node _verify2_tmp.js)",
+      "Bash(node _verify3_tmp.js)",
+      "Bash(node _verify4_tmp.js)",
+      "Bash(node _verify5_tmp.js)"
+    ]
+  }
+}
